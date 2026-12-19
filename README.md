@@ -58,7 +58,7 @@ The application does not include a hosted Lavalink node or a bundled `yt-dlp` ex
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL> Alisa
+git clone https://github.com/kanha-24/alisa.git Alisa
 cd Alisa
 ```
 
@@ -188,12 +188,47 @@ A static-only host cannot run the Node.js API or proxy audio streams. The fronte
 
 ## Credits
 
-**Created and maintained by Kanha.**
+<div align="center">
 
-- GitHub: [@kanha-24](https://github.com/kanha-24)
-- Discord: `Peter.sx`
-- Discord user ID: `1380157225921941537`
-- Additional Discord identity: `_heavnlyimpact`
+### Development Team
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/kanha-24">
+        <img src="https://github.com/kanha-24.png" width="100px" alt="Kanha"/>
+        <br/>
+        <strong>Kanha</strong>
+      </a>
+      <br/>
+      <sub>Lead Developer</sub>
+      <br/><br/>
+      <sub>Discord: Peter.sx</sub>
+      <br/>
+      <sub>ID: 1380157225921941537</sub>
+      <br/>
+      <sub>_heavnlyimpact</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/soulhuyaarqt">
+        <img src="https://github.com/soulhuyaarqt.png" width="100px" alt="Soul"/>
+        <br/>
+        <strong>Soul</strong>
+      </a>
+      <br/>
+      <sub>Developer</sub>
+      <br/><br/>
+      <sub>Discord: ! Soul</sub>
+      <br/>
+      <sub>ID: 1404355902441652235</sub>
+      <br/>
+      <sub>urbby.ly</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
 - Community & support: [discord.gg/safar](https://discord.gg/safar)
 
 ## License
@@ -271,12 +306,12 @@ Open the Vite address printed in the second session. The Vite configuration prox
 
 These steps publish the project source to your own GitHub repository. First create a **new empty repository** named `alisa` under your GitHub account at <https://github.com/new>. Do not initialize it with a README, license, or `.gitignore`, because this project already contains those files.
 
-In Termux, enter the project folder and configure Git (replace the example email with the email associated with your GitHub account):
+In Termux, enter the project folder and configure Git:
 
 ```bash
 cd ~/storage/downloads/Alisa
-git config --global user.name "Kanha"
-git config --global user.email "YOUR_GITHUB_EMAIL"
+git config --global user.name "kanha-24"
+git config --global user.email "shubhamhande204@gmail.com"
 git init
 git add .
 git commit -m "Initial Alisa release"
